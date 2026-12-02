@@ -103,7 +103,7 @@ export function getAuthorizationUrl(redirectUri: string, state: string): string 
       config_id: requireEnv("META_LOGIN_CONFIG_ID"),
       redirect_uri: redirectUri,
       response_type: "code",
-      prompt: "login",
+      
       state,
     });
     return `https://www.facebook.com/dialog/oauth?${params.toString()}`;
